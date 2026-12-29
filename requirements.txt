@@ -1,0 +1,4 @@
+cryptography
+Pillow
+PyPDF2
+fpdf
