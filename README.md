@@ -53,9 +53,9 @@ python mini_terminal.py
 
 # CLI examples
 python steg_crypto.py genkeys --pub-out pubkey.pubpem --priv-out privkey.privenc --password "strong-password"
-python steg_crypto.py encrypt-file --in-file secret.txt --out-file secret.encf --pub-key pubkey.pubpem
+python steg_crypto.py encrypt-file --in-file secret.txt --out-file secret.encf --pub pubkey.pubpem
 python steg_crypto.py decrypt-file --in-file secret.encf --out-file secret.txt --enc-priv privkey.privenc --password "strong-password"
-python steg_crypto.py gen-onion-keys
+python steg_crypto.py gen-onion-keys --rsa-pub-out onion_pub.pem --rsa-priv-out onion_priv.privenc --chacha-out onion_chacha.key --aes-out onion_aes.key --password "strong-password"
 python steg_crypto.py onion --help
 python steg_crypto.py embed-image --help   # hide a key inside a PNG
 python steg_crypto.py extract-image --help # get it back
