@@ -1,0 +1,23 @@
+# Key material — never commit
+*.privenc
+*.pubpem
+*.key
+*.pem
+privkey*
+pubkey*
+onion_*
+
+# Encrypted outputs & covers with hidden keys
+*.encf
+*.onion
+*.chacha
+*.aes
+cover.png
+cover.txt
+cover.pdf
+extracted.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
